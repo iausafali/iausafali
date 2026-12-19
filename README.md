@@ -1,107 +1,110 @@
+<!--
+  Profile README for @iausafali
+  Keep claims evidence-based. Update the "currently exploring" section as projects evolve.
+-->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1b27,100:7aa2f7&height=240&section=header&text=Ausaf%20Ali&fontSize=80&animation=fadeIn&fontColor=79ffad" />
+  <img src="assets/profile-header.svg" alt="Ausaf Ali — AI Systems, Data Science, Security" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/iausafali">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=BS+Data+Science+Student;C%2B%2B+Forensic+Architect;Automation+Specialist+(n8n);Logic+Driven.+Impact+Obsessed." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=900&color=58DDF7&center=true&vCenter=true&width=680&lines=BS+Data+Science+%40+UCP+Lahore;Learning+Machine+Learning+from+first+principles;Building+systems%2C+not+just+notebooks;Exploring+AI+security+and+reliable+AI" alt="Animated introduction" />
   </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/iausafali?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-0B1726?style=for-the-badge&logo=github&logoColor=58DDF7" alt="Projects"/></a>
+  <a href="mailto:iausafaliofficial@proton.me"><img src="https://img.shields.io/badge/Contact-Email-0B1726?style=for-the-badge&logo=protonmail&logoColor=7CFFB2" alt="Email"/></a>
+  <a href="https://www.instagram.com/iausafali"><img src="https://img.shields.io/badge/Instagram-Connect-0B1726?style=for-the-badge&logo=instagram&logoColor=E9A1C8" alt="Instagram"/></a>
 </p>
 
 ---
 
-### 🧬 Digital Identity
-*"Every line of code leaves a fingerprint. I build the tools that find them."*
+## About
 
-<table align="center">
+I'm **Ausaf Ali**, a Data Science undergraduate at the **University of Central Punjab, Lahore** (expected 2028).
+
+I'm working toward becoming an engineer who can understand intelligent systems from their mathematical foundations to their implementation, deployment, and security.
+
+My current interests:
+
+- **Machine Learning & AI:** statistical learning, model internals, deep learning
+- **Systems Engineering:** C/C++, algorithms, operating systems, performance
+- **AI Security:** threat modelling, secure AI systems, adversarial robustness
+- **Research & Engineering:** reproducible experiments, benchmarks, technical writing
+
+I prefer first-principles understanding, implementation, and measurable evidence over collecting course certificates.
+
+## Current learning
+
+| Area | Current direction |
+|---|---|
+| Machine Learning | Core algorithms, mathematical foundations, implementation |
+| Artificial Intelligence | Search, reasoning, and intelligent systems |
+| Systems | Operating systems, C/C++, low-level foundations |
+| Information Security | Security principles and practical defensive thinking |
+| Research practice | Experiments, evaluation, documentation |
+
+## Selected work
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🚀 Mission Control</h4>
-      <ul>
-        <li>🔭 <b>Focus:</b> Architecting data-driven automation & forensic C++ engines.</li>
-        <li>👯 <b>Open To:</b> ML research, API pipeline scaling, and algorithmic optimization.</li>
-        <li>⚡ <b>Mantra:</b> If it can be automated, it should be. If it's data, it should be analyzed.</li>
-      </ul>
+      <h3><a href="https://github.com/iausafali/ContextOS">ContextOS</a></h3>
+      <p><b>AI context & memory infrastructure</b></p>
+      <p>A local-first Chrome extension for capturing AI conversations, extracting structured memories, tracking evidence, and organizing reusable context packs.</p>
+      <p><code>JavaScript</code> <code>Chrome Extension</code> <code>LLMs</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🧠 Knowledge Graph</h4>
-      <ul>
-        <li>🌱 <b>Currently Mastering:</b> Scalable Model Deployment & Bayesian Statistics.</li>
-        <li>💬 <b>Consult Me On:</b> Forensic Stylometry, Python Workflows, & n8n Logic.</li>
-        <li>🤝 <b>Seeking:</b> Mentorship in High-Performance Computing (HPC).</li>
-      </ul>
+      <h3><a href="https://github.com/iausafali/forensic-code-stylometry">Forensic Code Stylometry</a></h3>
+      <p><b>Code authorship analysis in C++</b></p>
+      <p>A forensic analysis project that represents coding-style characteristics as features and compares profiles using distance-based similarity.</p>
+      <p><code>C++</code> <code>OOP</code> <code>Feature Engineering</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/iausafali/AI-Security-Master-Roadmap">AI Security Master Roadmap</a></h3>
+      <p><b>Four-year learning and execution programme</b></p>
+      <p>An evidence-driven roadmap connecting AI, mathematics, systems engineering, and security through implementations, experiments, benchmarks, and authorized security labs.</p>
+      <p><code>AI</code> <code>Systems</code> <code>Security Research</code></p>
     </td>
   </tr>
 </table>
 
----
-
-### 🔍 Project Spotlight: The Forensic Engine
+## Technical toolkit
 
 <p align="center">
-  <a href="https://github.com/iausafali/forensic-code-stylometry">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iausafali&repo=forensic-code-stylometry&theme=tokyonight&border_color=79ffad&show_owner=true" />
-  </a>
-</p>
-
-> **The Science:** By mapping code to a multi-dimensional vector space, this engine identifies authors via **Euclidean Distance**. It's where Data Science meets Systems Engineering.
-
-$$Similarity = \left(1.0 - \frac{\sqrt{\sum (P_{1,i} - P_{2,i})^2}}{MaxDist}\right) \times 100$$
-
----
-
-### 🛠️ Technical Arsenal
-
-| **Core Engineering** | **Data & Automation** | **Environments** |
-| :--- | :--- | :--- |
-| ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=flat-square&logo=n8n&logoColor=white) |
-| ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-| ![OOP](https://img.shields.io/badge/OOP-Systems-79ffad?style=flat-square) | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-
----
-
-### 📈 Contribution Mastery
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iausafali&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iausafali&theme=tokyonight&hide_border=false&layout=compact" width="48%" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,linux,git,github,mysql,vscode&theme=dark" alt="Technology icons"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=iausafali&theme=tokyonight&hide_border=false&stroke=79ffad" width="100%" />
+  <img src="https://img.shields.io/badge/NumPy-Exploring-123B50?style=flat-square&logo=numpy" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-Exploring-123B50?style=flat-square&logo=pandas" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-Learning-123B50?style=flat-square&logo=scikitlearn" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/SQL-Practice-123B50?style=flat-square&logo=postgresql" alt="SQL"/>
 </p>
 
-#### 🐍 Activity Flow
+## GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iausafali/iausafali/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iausafali&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iausafali&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=iausafali&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/iausafali/iausafali/output/github-snake-dark.svg" alt="GitHub contribution snake"/>
 </p>
 
 ---
 
-### 🏆 Milestone Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=iausafali&theme=tokyonight&no-frame=false&margin-w=4" />
-</p>
-
----
-
-### 🌐 Let's Build the Future
-
-<p align="center">
-  <a href="https://instagram.com/iausafali">
-    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:iausafaliofficial@proton.me">
-    <img src="https://img.shields.io/badge/PROTON_MAIL-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=iausafali&icon=5&color=00D4FF" />
-</p>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <b>Understand deeply. Build deliberately. Verify with evidence.</b>
+  <br/>
+  <sub>Always learning. Always building.</sub>
 </p>
