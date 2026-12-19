@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/>
+      <stop offset="0.55" stop-color="#0B1726"/>
+      <stop offset="1" stop-color="#102C3A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#7CFFB2" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8AB8CC" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+  <circle cx="1030" cy="65" r="180" fill="#00D4FF" opacity=".055"/>
+  <circle cx="1030" cy="65" r="120" fill="none" stroke="#00D4FF" stroke-opacity=".18"/>
+  <circle cx="1030" cy="65" r="82" fill="none" stroke="#7CFFB2" stroke-opacity=".2"/>
+  <path d="M0 270H1200" stroke="url(#line)" stroke-width="2"/>
+  <path d="M790 0L650 330M880 0L740 330M970 0L830 330" stroke="#00D4FF" stroke-opacity=".07"/>
+  <text x="78" y="133" fill="#EAF7FF" font-family="monospace" font-size="62" font-weight="700" letter-spacing="2">AUSAF ALI</text>
+  <text x="82" y="181" fill="#58DDF7" font-family="monospace" font-size="19" letter-spacing="3">AI SYSTEMS · DATA SCIENCE · SECURITY</text>
+  <text x="82" y="229" fill="#A7BACB" font-family="monospace" font-size="15">Understand deeply. Build deliberately. Verify with evidence.</text>
+  <text x="1090" y="287" fill="#7CFFB2" font-family="monospace" font-size="12" text-anchor="end">/ BUILDING IN PUBLIC</text>
+</svg>
