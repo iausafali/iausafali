@@ -1,104 +1,92 @@
-<!-- @iausafali | Terminal profile. Claims intentionally kept evidence-based. -->
+<!-- @iausafali | Terminal-mode profile. Live data is provided by GitHub widgets. -->
 
-<p align="center">
-  <img src="assets/terminal-profile.svg" width="100%" alt="Ausaf Ali terminal-style developer profile" />
-</p>
+<div align="center">
+  <img src="assets/ascii-portrait.svg" width="100%" alt="Actual profile photograph converted into cyan ASCII art inside a terminal window" />
+</div>
 
-<p align="center">
-  <a href="https://github.com/iausafali?tab=repositories">[ REPOSITORIES ]</a> ·
-  <a href="mailto:iausafaliofficial@gmail.com">[ EMAIL ]</a> ·
-  <a href="https://www.instagram.com/iausafali">[ INSTAGRAM ]</a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=900&color=62E6C7&center=true&vCenter=true&width=760&lines=Learning+machine+learning+from+first+principles;Building+systems%2C+not+just+notebooks;Exploring+AI+security+and+reliable+AI;Understand+deeply.+Build+deliberately.+Verify+with+evidence." alt="Terminal-style introduction" />
-</p>
+`[ GITHUB ]` · `[ PROJECTS ]` · `[ RESEARCH ]` · `[ LEARNING IN PUBLIC ]`
 
----
+</div>
 
-## `$ cat about.txt`
+## `$ whoami`
 
-I'm **Ausaf Ali**, a **Data Science undergraduate at the University of Central Punjab, Lahore**, expected to graduate in 2028.
+```text
+USER       : Ausaf Ali
+HANDLE     : @iausafali
+ROLE       : BS Data Science Undergraduate
+INSTITUTE  : University of Central Punjab, Lahore
+GRADUATION : 2028
 
-I'm working toward the intersection of **machine learning, AI systems, software engineering, and security**. My goal is to understand intelligent systems from their mathematical foundations to their implementation, infrastructure, evaluation, and failure modes.
+FIELD      : Data Science / Machine Learning / AI Systems / Security
+MISSION    : Understand intelligent systems. Build them responsibly.
+PHILOSOPHY : First principles -> implementation -> experiments -> evidence
+STATUS     : Learning, building, documenting.
+```
 
-I value first-principles understanding, working implementations, reproducible experiments, and honest technical documentation. I would rather show a small project that works than make a large claim that doesn't.
+## `$ cat /etc/profile`
 
-## `$ systemctl status learning`
+I'm a Data Science undergraduate interested in the engineering behind intelligent systems: the mathematics, algorithms, software, infrastructure, and security properties that make them work.
 
-| Domain | Current direction |
-|---|---|
-| Machine Learning | Mathematical foundations, core algorithms, NumPy-first implementations |
-| Artificial Intelligence | Search, reasoning, model behaviour, deep learning foundations |
-| Systems | C/C++, data structures, operating systems, performance fundamentals |
-| Security | Information security principles, defensive thinking, safer AI systems |
-| Engineering | Testing, experiments, documentation, open-source collaboration |
+My long-term direction is **AI and machine learning engineering**, with a strong foundation in systems and security. I prefer understanding mechanisms and implementing them over collecting tools or making inflated claims.
 
-## `$ ls ./projects`
+## `$ tree -L 1 ~/repositories`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/iausafali/ContextOS">ContextOS</a></h3>
-      <p><b>AI context and memory workflows</b></p>
-      <p>A local-first Chrome extension concept for capturing AI conversations, extracting structured memories, and organizing reusable context packs with user control in mind.</p>
-      <code>JavaScript</code> <code>Chrome Extension</code> <code>LLM workflows</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/iausafali/forensic-code-stylometry">Forensic Code Stylometry</a></h3>
-      <p><b>Source-code authorship signals</b></p>
-      <p>A C++ project that extracts structural coding-style features and compares profiles using distance-based similarity.</p>
-      <code>C++</code> <code>OOP</code> <code>Feature engineering</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/iausafali/AI-Security-Master-Roadmap">AI Security Master Roadmap</a></h3>
-      <p><b>Long-horizon technical roadmap</b></p>
-      <p>An evidence-driven roadmap connecting AI, mathematics, systems engineering, and security through implementations, experiments, benchmarks, and authorized labs.</p>
-      <code>AI</code> <code>Systems</code> <code>Security</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/iausafali/MachineLearning">MachineLearning</a></h3>
-      <p><b>ML learning and experiments</b></p>
-      <p>A workspace for machine-learning study and implementation as I strengthen the theory and engineering behind the models.</p>
-      <code>Python</code> <code>Machine Learning</code>
-    </td>
-  </tr>
-</table>
+| Repository | Description | Primary area |
+|---|---|---|
+| [`ContextOS`](https://github.com/iausafali/ContextOS) | Local-first browser extension for capturing AI conversations, extracting structured memories and managing reusable context packs. | JavaScript · AI workflows |
+| [`forensic-code-stylometry`](https://github.com/iausafali/forensic-code-stylometry) | C++ forensic code authorship and tampering analysis using structural style features and similarity comparisons. | C++ · Code analysis |
+| [`AI-Security-Master-Roadmap`](https://github.com/iausafali/AI-Security-Master-Roadmap) | Four-year evidence-driven roadmap connecting AI systems engineering, mathematics, systems and security. | AI · Systems · Security |
+| [`MachineLearning`](https://github.com/iausafali/MachineLearning) | Machine-learning concepts, algorithms from scratch and library-based experiments. | Python · ML |
+| [`Employee-Management-System`](https://github.com/iausafali/Employee-Management-System) | C++ OOP project demonstrating deep copy, constructors, destructors, static members and dynamic allocation. | C++ · OOP |
+| [`Student-grade-calculator`](https://github.com/iausafali/Student-grade-calculator) | C++ student record management project demonstrating classes, constructors, encapsulation and grade calculation. | C++ · OOP |
+| [`Exercism_Python_Practice`](https://github.com/iausafali/Exercism_Python_Practice) | Python practice and problem-solving exercises. | Python · Practice |
 
-## `$ ./github-stats`
+```text
+[ repository index ]
+7 public project repositories listed
+Use the links above to inspect source, documentation and current project state.
+```
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iausafali&show_icons=true&theme=transparent&hide_border=true&title_color=62E6C7&text_color=C6D2E4&icon_color=B58CFF&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iausafali&layout=compact&theme=transparent&hide_border=true&title_color=62E6C7&text_color=C6D2E4" alt="Top languages" />
-</p>
+## `$ ./current-focus`
 
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=iausafali&theme=transparent&hide_border=true&ring=62E6C7&fire=B58CFF&currStreakLabel=62E6C7&sideLabels=C6D2E4&dates=8191A8" alt="GitHub contribution streak" />
-</p>
+```yaml
+machine_learning:
+  - mathematical foundations
+  - core algorithms and NumPy-first implementation
+artificial_intelligence:
+  - search, reasoning and deep learning foundations
+systems:
+  - C/C++, data structures and operating systems
+security:
+  - information security and safer AI system design
+engineering:
+  - testing, reproducibility, documentation and open source
+```
 
-<p align="center">
-  <img width="96%" src="https://raw.githubusercontent.com/iausafali/iausafali/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution graph animation" />
-</p>
+## `$ ./github --live`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iausafali&show_icons=true&theme=transparent&hide_border=true&title_color=63E6D0&text_color=C8D6E5&icon_color=8CB8FF&rank_icon=github&include_all_commits=true" alt="Live GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iausafali&layout=compact&theme=transparent&hide_border=true&title_color=63E6D0&text_color=C8D6E5" alt="Live language statistics" />
+  <img width="90%" src="https://streak-stats.demolab.com?user=iausafali&theme=transparent&hide_border=true&ring=63E6D0&fire=8CB8FF&currStreakLabel=63E6D0&sideLabels=C8D6E5&dates=8294A8" alt="Live contribution streak" />
+  <img width="96%" src="https://raw.githubusercontent.com/iausafali/iausafali/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
+</div>
 
 ## `$ cat stack.txt`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,linux,git,github,vscode&theme=dark" alt="Python, C++, C, JavaScript, Linux, Git, GitHub and VS Code" />
-</p>
+```text
+LANGUAGES   : Python / C++ / C / JavaScript / SQL
+TOOLS       : Linux / Git / GitHub / VS Code
+DATA        : NumPy / Pandas / Matplotlib
+ML          : Learning and implementing core concepts
+```
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-learning-123B50?style=flat-square&logo=numpy" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-learning-123B50?style=flat-square&logo=pandas" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-learning-123B50?style=flat-square&logo=plotly" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/SQL-practice-123B50?style=flat-square&logo=postgresql" alt="SQL" />
-  <img src="https://img.shields.io/badge/scikit--learn-learning-123B50?style=flat-square&logo=scikitlearn" alt="scikit-learn" />
-</p>
+<div align="center">
 
----
+`[ github.com/iausafali ]` · `[ iausafaliofficial@gmail.com ]`
 
-<p align="center">
-  <b>Understand deeply. Build deliberately. Verify with evidence.</b><br />
-  <sub>Learning in public, one real implementation at a time.</sub>
-</p>
+**BUILD. BREAK. UNDERSTAND. IMPROVE.**
+
+</div>
