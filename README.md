@@ -93,7 +93,7 @@ I value first-principles learning, working implementations, reproducible experim
 </p>
 
 <p align="center">
-  <img width="96%" src="https://raw.githubusercontent.com/iausafali/iausafali/output/github-snake-dark.svg" alt="Contribution graph animation" />
+  <img width="96%" src="https://raw.githubusercontent.com/iausafali/iausafali/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
 </p>
 
 ---
