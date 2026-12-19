@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">iausafali terminal profile</title>
+<desc id="desc">A dark developer terminal showing an ASCII monogram, system profile, focus areas and links.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090D18"/><stop offset=".52" stop-color="#11152A"/><stop offset="1" stop-color="#082C34"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56E0C5"/><stop offset=".52" stop-color="#64A8FF"/><stop offset="1" stop-color="#B58CFF"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151D31"/><stop offset="1" stop-color="#0D202B"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#A6C7D8" stroke-opacity=".045"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+<rect x="2" y="2" width="1196" height="516" rx="20" fill="none" stroke="url(#edge)" stroke-opacity=".75" stroke-width="2"/>
+<path d="M22 58H1178" stroke="#8298B5" stroke-opacity=".24"/>
+<circle cx="34" cy="31" r="7" fill="#FF6B75"/><circle cx="58" cy="31" r="7" fill="#F4C75E"/><circle cx="82" cy="31" r="7" fill="#5CD69B"/>
+<text x="110" y="37" fill="#B7C5D9" font-family="monospace" font-size="17">README.md</text>
+<text x="1152" y="37" fill="#6B8CA5" font-family="monospace" font-size="14" text-anchor="end">~/iausafali</text>
+<rect x="28" y="80" width="390" height="392" rx="14" fill="#090F1C" stroke="#34445C"/>
+<text x="52" y="112" fill="#62E6C7" font-family="monospace" font-size="15">$ whoami --visual</text>
+<g fill="#61D7C2" font-family="monospace" font-size="15" xml:space="preserve">
+<text x="50" y="160">             ░▒▓████▓▒░</text>
+<text x="50" y="180">          ░▓████████████▓░</text>
+<text x="50" y="200">        ▒██████▓░  ░▓██████▒</text>
+<text x="50" y="220">       ██████░      ░██████</text>
+<text x="50" y="240">       ██████  ░██░  ██████</text>
+<text x="50" y="260">        ▓████████████████▓</text>
+<text x="50" y="280">          ▒████████████▒</text>
+<text x="50" y="300">       ░▓███▓░      ░▓███▓░</text>
+<text x="50" y="320">      ▓███░            ░███▓</text>
+<text x="50" y="340">     ███░                ░███</text>
+<text x="50" y="360">    ▓██                    ██▓</text>
+</g>
+<path d="M52 388H390" stroke="#34445C"/>
+<text x="52" y="420" fill="#91A8C1" font-family="monospace" font-size="14">IDENTITY: HUMAN / BUILDER</text>
+<text x="52" y="446" fill="#62E6C7" font-family="monospace" font-size="14">STATUS: LEARNING + SHIPPING</text>
+<rect x="440" y="80" width="732" height="392" rx="14" fill="url(#panel)" stroke="#34445C"/>
+<text x="470" y="120" fill="#B58CFF" font-family="monospace" font-size="17">ausaf@github</text>
+<path d="M470 135H1142" stroke="#52647F" stroke-opacity=".6"/>
+<g font-family="monospace" font-size="17">
+<text x="470" y="174" fill="#62E6C7">Name</text><text x="580" y="174" fill="#E8EDF7">Ausaf Ali</text>
+<text x="470" y="207" fill="#62E6C7">Role</text><text x="580" y="207" fill="#E8EDF7">Data Science Undergraduate</text>
+<text x="470" y="240" fill="#62E6C7">Base</text><text x="580" y="240" fill="#E8EDF7">UCP · Lahore, Pakistan</text>
+<text x="470" y="273" fill="#62E6C7">Focus</text><text x="580" y="273" fill="#E8EDF7">ML / AI Systems / Security</text>
+<text x="470" y="306" fill="#62E6C7">Method</text><text x="580" y="306" fill="#E8EDF7">First principles → implementation → evidence</text>
+</g>
+<path d="M470 332H1142" stroke="#52647F" stroke-opacity=".6"/>
+<text x="470" y="366" fill="#B58CFF" font-family="monospace" font-size="16">CURRENT MISSION</text>
+<text x="470" y="397" fill="#C6D2E4" font-family="monospace" font-size="15">Build a strong foundation in intelligent systems,</text>
+<text x="470" y="422" fill="#C6D2E4" font-family="monospace" font-size="15">systems engineering and trustworthy AI.</text>
+<text x="470" y="452" fill="#62E6C7" font-family="monospace" font-size="14">github.com/iausafali</text>
+<circle cx="1128" cy="105" r="5" fill="#62E6C7" filter="url(#glow)"/>
+</svg>
