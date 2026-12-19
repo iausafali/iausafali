@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="610" viewBox="0 0 760 610" role="img" aria-labelledby="title desc">
+<title id="title">Ausaf Ali ASCII portrait</title><desc id="desc">A grayscale photograph of Ausaf Ali converted into a dense monospace ASCII portrait, displayed inside a terminal window.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D19"/><stop offset="1" stop-color="#101D2B"/></linearGradient><linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9BE9FF"/><stop offset="1" stop-color="#3C9CBF"/></linearGradient></defs>
+<rect width="760" height="610" rx="16" fill="url(#bg)" stroke="#3E718D" stroke-width="2"/>
+<path d="M0 46H760" stroke="#34566C"/><circle cx="25" cy="23" r="7" fill="#FF6B75"/><circle cx="49" cy="23" r="7" fill="#F4C75E"/><circle cx="73" cy="23" r="7" fill="#5CD69B"/>
+<text x="100" y="29" fill="#9EB4C8" font-family="monospace" font-size="15">portrait.asc  |  source: profile photo</text>
+<text x="32" y="74" fill="#63E6D0" font-family="monospace" font-size="14">$ render --mode ascii --tone cyan</text>
+<text x="32" y="98" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">=*####%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%@@@@@@@@@@@@@@@@@</text>
+<text x="32" y="108.4" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">*#####%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%@@@@@@@@@@@@@@@@@</text>
+<text x="32" y="118.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">#######%%%%%%%%%%%%%%%%%%%%%%%%%@@@@@@@@@%%%%%%%%%%%%%%%@@@@@@@@@@@@@@@@</text>
+<text x="32" y="129.2" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">########%%%%%%%%%%%%%%%%%%%%@@@@@@@@@@@@@@@@@@%%%%%%%%%%%%@@@@@@@@@@@@@@</text>
+<text x="32" y="139.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">########%%##%%%%%%%%%%%%%@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%%@@@@@@@@@@@@@</text>
+<text x="32" y="150" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">###################%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%%@@@@@@@@@@@@</text>
+<text x="32" y="160.4" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##################%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%%%@@@@@@@@@</text>
+<text x="32" y="170.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##################%%@@@@@@@@@@@@@@@@@@%@@@@@@@@@@@@@%%%%%%%%%%%@@@@@@@@@</text>
+<text x="32" y="181.2" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##################%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%%%@@@@@@@@</text>
+<text x="32" y="191.60000000000002" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##################%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%%%%@@@@@@</text>
+<text x="32" y="202" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##################%@@@@@@@@@@@%#*+=---==*@@@@@@@@@@@@%%%%%%%%%%%%%%@@@@@</text>
+<text x="32" y="212.4" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">###################%@@@@@@@%#+=--:.....:=#@@@@@@@@@@@%%%%%%%%%%%%%%%@@@@</text>
+<text x="32" y="222.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">###################%@@@@%##*+=---:.....:=#%@@@@@@@@@%%%%%%%%%%%%%%%%%%%@</text>
+<text x="32" y="233.20000000000002" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">####################%@@@%**++==--:......-#@@@%@@@@@@%%%%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="243.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">*###################%@@@%**+===--:... ...:+%%%%@@@@@%%%%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="254" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">***##################@@@%*+====-..   ......:=@%%@@@%%%%%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="264.4" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">***##################@@@#*=--==---+*+=-::....*%%#+--+#%%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="274.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">***###################@@@%#++=+#%%%%+--::....-%%- .:+*%%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="285.20000000000005" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">*****##*##############@@@@@@%+=++#%#%#+*=:...:*+:+=.:#%%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="295.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">******#**#**##########%@@@@@@= .:#%+#*-::   ..==.:=::%#%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="306" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">**************##*######@@%@@@=   :+*+-:     .:==.  .+%#%%%%%%%%%%%%%%%%%</text>
+<text x="32" y="316.4" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">*********************##%@@@@%=     :::.    .::=+...=#####%%%%%%%%%%%%%%%</text>
+<text x="32" y="326.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">**********#****##***##*%@%%@%-     ........:::++::+%#####%%%%%%%%%%%%%%%</text>
+<text x="32" y="337.20000000000005" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">**************#******#*%@%%@#:    .::. ...:::-==+=*%########%%%%%%%%%%%%</text>
+<text x="32" y="347.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">**************#********#@%%@#-..:::--.....:::--=:.+%#########%%%%%%%%%%%</text>
+<text x="32" y="358" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">************************#@@@@%#**+:.::....:::--=-:+%#########%%%%%%%%%%%</text>
+<text x="32" y="368.40000000000003" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">*********#*##************%@@@@@%+:::::..::::--=+--++*#########%%%%%%%%%%</text>
+<text x="32" y="378.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">********#****************#@@@@*#**+*%#-::---==+=:-= .%########%%%%%%%%%%</text>
+<text x="32" y="389.2" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">*****##**##*************#*%@@@@%#*====+----=+*+--:  .%@########%%%%%%%%%</text>
+<text x="32" y="399.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">######***##**************#*%@@@%%%#+-----==***=-.  :%@@@########%%%%%%%%</text>
+<text x="32" y="410" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">######*#*#***##**********##*%@@@%*=-:::-=+##*=:   -@@@@@@#######%%%%%%%%</text>
+<text x="32" y="420.40000000000003" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">#############*****#*******##*%@%*+-:::-+#%%*-    *@@@@@@@@#######%%%%%%%</text>
+<text x="32" y="430.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">#############***#********####*%@@@%##%%%@#-    .#@%@@@@@@@@%#####%%%%%%%</text>
+<text x="32" y="441.2" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">############*************#####*#%@@@@@@%=     -%@%@@@@@@@@@@@%%##%%%%%%%</text>
+<text x="32" y="451.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">###############*********########*#@@@%+.     =@@%@@@@@@@@@@@@@@%%#%%%%%%</text>
+<text x="32" y="462" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">###################****#########%%#@%-      =@@@@@@@@@@@@@@@@@@@@%%%%%%%</text>
+<text x="32" y="472.40000000000003" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##############################%@@%%*.      =@@@@@@@@@@@@@@@@@@@@@@@%%%%%</text>
+<text x="32" y="482.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">################**##########%@@@@@@@:     =@@@@@@@@@@@@@@@@@@@@@@@@@@%%%</text>
+<text x="32" y="493.2" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">#################**#######%@@@@@@@@@@=   -@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%</text>
+<text x="32" y="503.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##########################@@@@@@@@@@@@* -@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="32" y="514" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">#################*#######@@@@@@@@@@@+--+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="32" y="524.4000000000001" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">###################*#*##%@@@@@@%@%%#: :@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="32" y="534.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">################*+*#*--#@@@@@@@#@@%#..@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="32" y="545.2" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">################+-:=*--*@@@@@@*%@@@- %@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="32" y="555.6" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">################-::+@==-%@@@@#*@@@% *@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@</text>
+<text x="32" y="566" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">##############%*::.-%#=:=@@@%+#@@@-=@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%=-%@@</text>
+<text x="32" y="576.4000000000001" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">############+=*+:::.:*+-:+@@++@@@#-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%@@@</text>
+<text x="32" y="586.8" fill="url(#ink)" font-family="monospace" font-size="9.5" xml:space="preserve">############+==+=:::..:-::%%=%@@@=%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+</svg>
