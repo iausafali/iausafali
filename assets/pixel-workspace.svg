@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
 <title id="title">Ausaf Ali pixel-art coding workspace</title>
-<desc id="desc">A cozy midnight pixel-art developer room with a moonlit Lahore skyline, bookshelves, plants, a desk, glowing monitors and a small sleeping cat. A clean profile panel identifies Ausaf Ali and his AI, data science and security interests.</desc>
+<desc id="desc">A cozy midnight pixel-art developer room with a moonlit Lahore skyline, bookshelves, plants, a desk, glowing monitors and a small sleeping cat. A neon pixel-art coding room with moonlit skyline, glowing monitors, bookshelves, plants and a sleeping cat.</desc>
 <defs>
  <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#090F25"/><stop offset="1" stop-color="#18284A"/></linearGradient>
  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071D32"/><stop offset="1" stop-color="#102E43"/></linearGradient>
@@ -45,11 +45,5 @@
 <rect x="258" y="42" width="612" height="92" fill="#0C1830" stroke="#355C7A" stroke-width="3"/>
 <text x="564" y="82" fill="#6DE9D3" font-family="monospace" font-size="35" font-weight="bold" text-anchor="middle">AUSAF ALI</text>
 <text x="564" y="111" fill="#C6D9EA" font-family="monospace" font-size="17" text-anchor="middle">DATA SCIENCE  /  MACHINE LEARNING  /  AI SECURITY</text>
-<!-- desk foreground -->
-<rect x="0" y="438" width="1200" height="162" fill="#07101E" stroke="#1E4964" stroke-width="4"/>
-<rect x="20" y="456" width="1160" height="126" fill="#0B1728" stroke="#254D68" stroke-width="2"/>
-<text x="46" y="490" fill="#6DE9D3" font-family="monospace" font-size="21">&gt; CURRENT MISSION</text>
-<text x="46" y="524" fill="#E1EAF5" font-family="monospace" font-size="20">Understand intelligent systems. Build deliberately. Verify with evidence.</text>
-<text x="46" y="557" fill="#A9BBD0" font-family="monospace" font-size="16">UCP Lahore  |  BS Data Science  |  Class of 2028</text>
-<text x="1150" y="557" fill="#8DABFF" font-family="monospace" font-size="15" text-anchor="end">github.com/iausafali</text>
+<!-- lower dashboard removed: README panels below are live and separately rendered -->
 </svg>
